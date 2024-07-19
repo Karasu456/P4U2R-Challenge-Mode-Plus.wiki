@@ -1,5 +1,5 @@
 # Mission Overview
-
+On this page, we'll take a look at the type of trials presented within Challenge Mode+. 
 
 ## No. 01 - Auto Combo
 In Persona 4 Arena Ultimax, the player can perform a full combo using a singular button. This is an auto combo, which can be performed by repeatedly pressing the 'A' button.
