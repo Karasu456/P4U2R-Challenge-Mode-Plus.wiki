@@ -7,7 +7,7 @@ In Persona 4 Arena Ultimax, the player can perform a full combo using a singular
 ![Auto Combo](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/AutoCombo.gif)
 
 ## No. 02 - Special Moves
-In the game's original Challenge Mode, special moves are spread across multiple trials. Thus, removing the extra room to showcase more combo routes or character-specific mechanics. Because of this, I decided to condense the Special moves & subsequent SP moves trials into one.
+In the game's original Challenge Mode, special moves are spread across multiple trials. Thus, removing the extra room to showcase more combo routes or character-specific mechanics. Because of this, I decided to condense the Special moves & subsequent SP moves trials into one trial.
 
 ![Special Moves](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/SpecialMoves.gif)
 
