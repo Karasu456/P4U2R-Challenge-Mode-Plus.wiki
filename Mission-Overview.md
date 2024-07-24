@@ -66,17 +66,17 @@ When countering an opponent's aerial approach, it's often good to react with an 
 ![Air to Air](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/AirToAir.gif)
 
 ## No. 14 - Anti-Air
-As the name implies, these trials are dedicated to using a grounded anti-air starter. This is a good countermeasure to have against aerial opponents as the reward can be rather beneficial due to the typically stronger combo starter. 
+As the name implies, these trials are dedicated to using a grounded anti-air starter. This counter to an aerial approach is a good tool to have, as many of the anti-air starter moves have upper-body invulnerability, which protects the user from the oncoming attack.
 
 ![Anti_Air](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/Anti-Air.gif)
 
 ## No. 15 - All Out Attack(Launch)
-Using the game's universal overhead attack, All Out Attack, we can showcase combo routes to both follow-ups. This trial is dedicated to the Launch variant, which sends the opponent into the air after pressing the 'C' button. Thus, allowing for an aerial ladder route.
+Using the game's universal overhead attack, All Out Attack, players can extend this approach into a full combo. This is a good tool to take advantage of when an opponent is found crouching during a block sequence. All Out Attack has two follow ups to combo with. The first is the Launch variant which sends the opponent into the air after pressing the 'C' button, allowing for an aerial ladder combo. While the second, is the Blowback variant which we'll talk about in the next trial.
 
 ![All Out Attack(Launch)](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/AllOutAttack(Launch).gif)
 
 ## No. 16 - All Out Attack(Blowback)
-As previously explained, the game's universal overhead attack, All Out Attack, has two different follow-ups. This trial is dedicated to the Blowback variant, which sends the opponent back from where you hit them. When landing this starter in the corner, you can get a full combo after timing the Blowback hit correctly to force a Fatal Counter.
+Now that we've covered the Launch version of All Out Attack, let's talk about the Blowback variant. All Out Attack Blowback is a follow up the game's universal overhead that allows you to push back the opponent. This can be used to reset the distance between players & further combo in the corner. When landing this starter in the corner, you can get a full combo after timing the Blowback hit correctly to force a Fatal Counter.
 
 ![All Out Attack(Blowback)](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/AllOutAttack(Blowback).gif)
 
