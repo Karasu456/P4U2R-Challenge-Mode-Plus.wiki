@@ -1,5 +1,5 @@
 # Mission Overview
-On this page, we'll take a look at the type of trials presented within Challenge Mode+. 
+On this page, we'll take a look at the type of trials presented within Challenge Mode+.
 
 ## No. 01 - Auto Combo
 In Persona 4 Arena Ultimax, the player can perform a full combo using a singular button. This is an auto combo, which can be performed by repeatedly pressing the 'A' button.
@@ -22,37 +22,36 @@ When a player is up a round within a match, they unlock access to their instant 
 ![Instant Kill](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/InstantKill.gif)
 
 ## No. 05 - Character Showcase I
-Due to notable mechanical differences that exist from character to character, the Character Showcase trials demonstrate a staple combo or gameplay mechanics for their character. These two trials are rather free-form, so you'll find that they will vary greatly.
+Due to notable mechanical differences that exist from character to character, the Character Showcase trials demonstrate something that is unique to their character, whether it's a staple combo, character mechanics, or a useful niche combo route. Because of this, these two trials are rather free-form. So you'll find that they will vary greatly from character to character.
 
 ![Character Showcase I](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/CharacterShowcaseI.gif)
 
 ## No. 06 - Character Showcase II
-As previously mentioned, the Character Showcase trials show different gameplay mechanics or a core combo for the character. Because of this, we can introduce core concepts for how a character can play
+As previously mentioned, the Character Showcase trials can show different character specific mechanics, a staple combo, or a niche but useful combo. These trials act as a primer for what is to come with playing the remainder of their combos trials.
 
 ![Character Showcase II](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/CharacterShowcaseII.gif)
 
 ## No. 07 - Midscreen I
-Now that we've covered the more basic concepts for a character's toolkit, we can now move on to where our combos are. To start them off, we'll go with two midscreen routes that work just about anywhere.
+Now that we've covered the more basic concepts for a character's toolkit, we can now move on to where our beginner combos are. To start them off, we'll go with two midscreen routes that will work starting from the midscreen.
 
 ![Midscreen I](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/MidscreenI.gif)
 
 ## No. 08 - Midscreen II
-Similar to Midscreen I, Midscreen II is an easier route that will generally work just about anywhere.
+Similar to Midscreen I, Midscreen II is another beginner route that starts from the midscreen. When playing through these, you'll see that the Midscreen routes will typically lead to the corner with some taking advantage of the positioning & using the wall to further extend a combo.
 
 ![Midscreen II](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/MidscreenII.gif)
 
 ## No. 09 - Corner I
-With different stage positioning, such as facing the corner, characters are often given much more combo ability to extend their usual routes. Corner I is an easier route to showcase the unique game state of corner-specific routes.
+With different stage positioning, such as facing the corner, characters are often given much more combo ability to extend their usual routes. Corner I is a beginner route used to showcase the unique game state of corner-specific routes.
 
 ![Corner I](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/CornerI.gif)
 
 ## No. 10 - Corner II
-Similar to Corner I, Corner II is an easier route that will only work in the corner.
-
+Similar to Corner I, Corner II is another easier route that requires being positioned nearby the corner. When doing these, you'll see that the route ends with the opponent being left in the corner with their back against the wall. Thus, allowing for a continued corner approach for great damage.
 ![Corner II](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/CornerII.gif)
 
 ## No. 11 - Defensive Options
-As a short break for more complex trials, these trials will showcase the defensive tools that a character can use. These tools are their Furious Action(aka Dragon Punch, "DP"), Guard Cancel & Guard Cancel Evasive Action, Reversal Burst, & Reversal Supers, where applicable.
+As a short break for more complex trials, these trials will showcase the defensive tools that a character can use. These tools are their Furious Action(aka Dragon Punch or "DP"), Guard Cancel & Guard Cancel Evasive Action, Reversal Burst, & their Reversal Supers, where applicable.
 
 ![Defensive Options](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/DefensiveOptions.gif)
 
