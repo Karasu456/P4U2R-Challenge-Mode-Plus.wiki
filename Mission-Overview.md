@@ -76,22 +76,22 @@ Using the game's universal overhead attack, All Out Attack, players can extend t
 ![All Out Attack(Launch)](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/AllOutAttack(Launch).gif)
 
 ## No. 16 - All Out Attack(Blowback)
-Now that we've covered the Launch version of All Out Attack, let's talk about the Blowback variant. All Out Attack Blowback is a follow up the game's universal overhead that allows you to push back the opponent. This can be used to reset the distance between players & further combo in the corner. When landing this starter in the corner, you can get a full combo after timing the Blowback hit correctly to force a Fatal Counter.
+Now that we've covered the Launch version of All Out Attack, let's talk about the Blowback variant. All Out Attack Blowback is a follow up the game's universal overhead that allows you to push back the opponent. This follow up is performed by pressing the 'D' button & if it is timed correctly, it can lead to a large Fatal Counter combo within the corner.
 
 ![All Out Attack(Blowback)](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/AllOutAttack(Blowback).gif)
 
 ## No. 17 - Midscreen III
-After covering most of the basics, we can now showcase more difficult, yet more damaging, combo routes to showcase more of a character's toolkit. Next, we'll continue with two midscreen routes that work just about anywhere.
+After covering most of the basics, we can now showcase more difficult, yet more damaging, combo routes to showcase more of a character's toolkit. Next, we'll continue with two routes starting from the midscreen position
 
 ![Midscreen III](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/MidscreenIII.gif)
 
 ## No. 18 - Midscreen IV
-Similar to Midscreen III, Midscreen IV is a more difficult, but more rewarding, route that will generally work just about anywhere.
+Similar to Midscreen III, Midscreen IV is a more difficult, but more rewarding, route that can be used starting from the middle of a stage.
 
 ![Midscreen IV](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/MidscreenIV.gif)
 
 ## No. 19 - Corner III
-Similar to the previously explored corner-specific routing in Corner I & II, Corner III & IV will do the same with more difficult, yet more damaging routes. These routes will only work in the corner due to their interaction with the stage's wall.
+Similar to the previously explained corner-specific routing of Corner I & II, Corner III & IV will do the same with more difficult, yet more damaging, routes. These routes will only work in the corner due to their interaction with the stage's wall.
 
 ![Corner III](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/CornerIII.gif)
 
