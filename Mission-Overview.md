@@ -27,7 +27,7 @@ Due to notable mechanical differences that exist from character to character, th
 ![Character Showcase I](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/CharacterShowcaseI.gif)
 
 ## No. 06 - Character Showcase II
-As previously mentioned, the Character Showcase trials can show different character specific mechanics, a staple combo, or a niche but useful combo. These trials act as a primer for what is to come with playing the remainder of their combos trials.
+As previously mentioned, the Character Showcase trials can show different character specific mechanics, a staple combo, or a niche but useful combo. These trials act as a primer for what is to come with playing the remainder of a character's combos trials.
 
 ![Character Showcase II](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/CharacterShowcaseII.gif)
 
