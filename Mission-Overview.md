@@ -1,8 +1,8 @@
 # Mission Overview
-On this page, we'll take a look at the type of trials presented within Challenge Mode+.
+On this page, we'll take a look at the type of combo trials presented within Challenge Mode+. These trials are made up of different combo routes that utilize their unique stage setting to hopefully teach how one could combo in the presented situation. Because of this, you'll see routes that utilize the midscreen/corner stage positioning, aerial ladder combos, or various counterhit combos. In completing these trials, it is hoped that the character becomes fairly familiar to the player & they have learned a bit of the character's general combo theory.
 
 ## No. 01 - Auto Combo
-In Persona 4 Arena Ultimax, the player can perform a full combo using a singular button. This is an auto combo, which can be performed by repeatedly pressing the 'A' button.
+In Persona 4 Arena Ultimax, the player can perform a full combo using a singular button. This is an auto combo, which can be performed by repeatedly pressing the 'A' button. Upon completing the auto combo's special move, the player will gain additional SP meter as a completion bonus for the auto combo.
 
 ![Auto Combo](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/AutoCombo.gif)
 
@@ -81,7 +81,7 @@ Now that we've covered the Launch version of All Out Attack, let's talk about th
 ![All Out Attack(Blowback)](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/AllOutAttack(Blowback).gif)
 
 ## No. 17 - Midscreen III
-After covering most of the basics, we can now showcase more difficult, yet more damaging, combo routes to showcase more of a character's toolkit. Next, we'll continue with two routes starting from the midscreen position
+After covering most of the basics, we can now showcase more difficult, yet more damaging, combo routes to showcase more of a character's toolkit. Next, we'll continue with two routes starting from the midscreen position.
 
 ![Midscreen III](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/MidscreenIII.gif)
 
@@ -101,7 +101,7 @@ Similar to Corner III, Corner IV is a more difficult, but more rewarding, route 
 ![Corner IV](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/CornerIV.gif)
 
 ## No. 21 - Forced Fatal I
-When landing a Counter hit against an opponent, the state of the Counter can be altered based on a few different things. The first of which is the initial attack used to begin the combo. Some moves have the property to force a Fatal Counter, which will then add extra hitstun and new combo links. The second is the status ailment of Fear, which allows for a Fatal Counter on any hit regardless of the attack being a proper Counter hit. And for the third, is what's known as a Fatal Recovery, but we'll explain this further later on.
+When landing a Counter hit against an opponent, the state of the Counter can be altered based on a few different things. The first of which is the initial attack used to begin the combo. Some moves have the property to force a Fatal Counter, which will then add extra hitstun and open up new combo links. The second is the status ailment of Fear, which applies a Fatal Counter on any hit regardless of the attack being a proper Counter. And for the third, is what's known as a Fatal Recovery, where an opponent uses an attack with the recovery state set to them being countered with a Fatal Counter on the moves active/recovery frames.
 
 ![Forced Fatal I](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/ForcedFatalI.gif)
 
@@ -111,12 +111,12 @@ As previously mentioned, a Fatal Counter can also be performed on any hit when t
 ![Forced Fatal II](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/ForcedFatalII.gif)
 
 ## No. 23 - Fatal Recovery
-And finally the third method of inflicting a Fatal Counter, Fatal Recovery. This Fatal Counter is set by attacking an opponent during an attack that has a Fatal Recovery property, including the recovery. An easy example of a move with this type of recovery applied to it is Narukami's Raging Lion(214 + A/B). The reason this move has the property tied to it is that it is a very fast and safe offensive tool, where it will often open up the defense of an opponent.
+And finally, the Fatal Recovery is a property applied to moves that are implied to be a high risk & high reward. When attacking an opponent during/after this type of attack, they are hit with a Fatal Counter. Which will then lead to a massive combo due to the access to any of your character's moves to start the combo with.
 
 ![Fatal Recovery](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/FatalRecovery.gif)
 
 ## No. 24 - Self-Awakening
-When a character is brought down to 35% HP or lower, they will enter a state called Awakening. This additionally gives them access to 1-2 SP Moves, a 50 meter bonus, & increased defenses, as a means to make a comeback possible regardless of the opponent's life lead. With the right combo routing, characters can take advantage of the bonus meter & unlocked supers from Awakening & make a strong comeback. These trials will show ways to deplete one's own HP enough to Self-Awaken and take advantage of Awakening's several bonuses.
+When a character is brought down to 35% HP or lower, they will enter a state called Awakening. This additionally will give them a 50 meter bonus, increased defenses, & unlocked access to 1-2 additional SP moves. These bonuses are granted as a means to make a comeback possible regardless of the opponent's life lead. With the right combo routing, characters can take advantage of the bonus meter & unlocked supers from Awakening & make an excellent comeback. These trials will show ways to deplete one's own HP enough to Self-Awaken and take advantage of Awakening's several bonuses.
 
 ![Self-Awakening](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/Self-Awakening.gif)
 
@@ -136,11 +136,11 @@ As you could probably guess, the next few trials are dedicated to showcasing Sha
 ![Shadow Frenzy I](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/ShadowFrenzyI.gif)
 
 ## No. 28 - Shadow Frenzy II
-
+When a Shadow-type character activates their Frenzy state without cancelling a move into it, they can preserve 50% of their Burst gauge to later activate Frenzy again or escape a threatening combo. Doing this type of Frenzy activation is considered to be a Neutral Frenzy & is a very strong tool to learn in playing the Shadow-type characters.
 ![Shadow Frenzy II](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/ShadowFrenzyII.gif)
 
 ## No. 29 - Shadow Frenzy III
-
+Shadow characters can also yield high damage combos off of a Counter hit & when given the right scenario these combos will likely close out a game due to the way Shadow-type characters play the game. While they do 10% less damage than Normal-type characters, their Frenzy combos are inescapable causing most of these routes to be used to secure a round.
 ![Shadow Frenzy III](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/ShadowFrenzyIII.gif)
 
 ## No. 30 - Challenge!
