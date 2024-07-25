@@ -1,4 +1,4 @@
-# Trial Overview
+# Challenge Mode+ Mission Overview
 On this page, we'll take a look at the type of combo trials presented within Challenge Mode+. These trials are made up of different combo routes that utilize their unique stage setting to hopefully teach how one could combo in the presented situation. Because of this, you'll see routes that utilize the midscreen/corner stage positioning, aerial ladder combos, or various counterhit combos. In completing these trials, it is hoped that the character becomes fairly familiar to the player & they have learned a bit of the character's general combo theory.
 
 ## No. 01 - Auto Combo
