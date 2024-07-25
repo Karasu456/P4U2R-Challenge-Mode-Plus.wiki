@@ -1,5 +1,5 @@
 # Challenge Mode+ Bugs
-Apologies in advance, for any issues experienced in playing Challenge Mode+. I'd like to be able to fix these prevalent issues, but it is beyond my capabilities & would prevent me from moving past this project 😅 
+Apologies in advance, for any issues experienced in playing Challenge Mode+. I'd like to be able to fix these prevalent issues, but it is beyond my current capabilities & would prevent me from moving past this project 😅 
 
 ## Shared Trial Action Input Commands
 Certain moves share the same internal data used to clear their respective trial action & as a result, this can lead to a trial action being cleared with the incorrect version of the move. In example, this can be easily seen with Akihiko's Maziodyne (C) or (D) SP move. Both versions of the move will clear a trial action dedicated to a specific version , such as "Maziodyne (C) - 214214 + C". As for fixing this, there's not really anything that can be done besides using the game's hit count or damage checks to clear the trial, but this is a messy solution that allows for other moves to clear the trial if the condition of hit count or damage dealt is met.
