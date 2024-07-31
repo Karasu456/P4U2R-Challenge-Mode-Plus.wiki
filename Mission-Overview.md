@@ -140,10 +140,12 @@ As you could probably guess, the next few trials are dedicated to showcasing Sha
 
 ## No. 28 - Shadow Frenzy II
 When a Shadow-type character activates their Frenzy state without cancelling a move into it, they can preserve 50% of their Burst gauge to later activate Frenzy again or escape a threatening combo. Doing this type of Frenzy activation is considered to be a Neutral Frenzy & is a very strong tool to learn in playing the Shadow-type characters.
+
 ![Shadow Frenzy II](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/ShadowFrenzyII.gif)
 
 ## No. 29 - Shadow Frenzy III
 Shadow characters can also yield high damage combos off of a Counter hit & when given the right scenario these combos will likely close out a game due to the way Shadow-type characters play the game. While they do 10% less damage than Normal-type characters, their Frenzy combos are inescapable causing most of these routes to be used to secure a round.
+
 ![Shadow Frenzy III](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/ShadowFrenzyIII.gif)
 
 ## No. 30 - Challenge!
