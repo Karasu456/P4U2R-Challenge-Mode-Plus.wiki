@@ -1,7 +1,8 @@
 # Challenge Mode+ Mission Overview
 On this page, we'll take a look at the type of combo trials presented within Challenge Mode+. These trials are made up of different combo routes that utilize their unique stage setting to hopefully teach how one could combo in the presented situation. Because of this, you'll see routes that utilize the midscreen/corner stage positioning, aerial ladder combos, or various counterhit combos. In completing these trials, it is hoped that the character becomes fairly familiar to the player & they have learned a bit of the character's general combo theory.
 
-Full Combo Documentation: https://docs.google.com/spreadsheets/d/1P3p8TvvjLZO5_8XuUfyGpc93y5v9auc1/edit?usp=sharing&ouid=114805141915497782554&rtpof=true&sd=true
+Full Combo Documentation:
+https://docs.google.com/spreadsheets/d/1P3p8TvvjLZO5_8XuUfyGpc93y5v9auc1/edit?usp=sharing&ouid=114805141915497782554&rtpof=true&sd=true
 
 ## No. 01 - Auto Combo
 In Persona 4 Arena Ultimax, the player can perform a full combo using a singular button. This is an auto combo, which can be performed by repeatedly pressing the 'A' button. Upon completing the auto combo's special move, the player will gain additional SP meter as a completion bonus for the auto combo.
