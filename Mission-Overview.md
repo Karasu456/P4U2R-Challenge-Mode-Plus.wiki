@@ -84,7 +84,7 @@ Using the game's universal overhead attack, All Out Attack, players can extend t
 ![All Out Attack(Launch)](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/AllOutAttack(Launch).gif)
 
 ## No. 16 - All Out Attack(Blowback)
-Now that we've covered the Launch version of All Out Attack, let's talk about the Blowback variant. All Out Attack Blowback is a follow up the game's universal overhead that allows you to push back the opponent. This follow up is performed by pressing the 'D' button & if it is timed correctly, it can lead to a large Fatal Counter combo within the corner.
+Now that we've covered the Launch version of All Out Attack, let's talk about the Blowback variant. All Out Attack Blowback is a follow up to the game's universal overhead that allows you to push back the opponent. This follow up is performed by pressing the 'D' button & if it is timed correctly, it can lead to a large Fatal Counter combo within the corner.
 
 ![All Out Attack(Blowback)](https://github.com/Karasu456/P4U2R-Challenge-Mode-Plus/blob/main/Trial%20Demos/AllOutAttack(Blowback).gif)
 
